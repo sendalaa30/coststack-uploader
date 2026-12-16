@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cost Stack Uploader</title>
+<style>
+:root{color-scheme:light dark}
+body{margin:0;padding:3rem 1.25rem 4rem;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#1a1a1a;background:#fff}
+main{max-width:44rem;margin:0 auto}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 .4rem}
+h2{font-size:1rem;margin:2rem 0 .4rem}
+p,li{margin:.5rem 0}
+ul{padding-left:1.2rem}
+.lede{color:#555;margin-bottom:2rem}
+footer{margin-top:3rem;padding-top:1rem;border-top:1px solid #e3e3e3;color:#666;font-size:.9rem}
+a{color:#0b57d0}
+@media (prefers-color-scheme:dark){body{background:#111;color:#e8e8e8}.lede,footer{color:#a8a8a8}footer{border-color:#2a2a2a}a{color:#8ab4f8}}
+</style>
+</head>
+<body>
+<main>
+<h1>Cost Stack Uploader</h1>
+<p class="lede">A private tool used by one person to publish videos to a single YouTube channel.</p>
+
+<h2>What this is</h2>
+<p>Cost Stack Uploader is not a public application. It has no sign-up, no user accounts and no audience. It exists so that the operator of one YouTube channel, <a href="https://www.youtube.com/@coststackhq">Cost Stack</a>, can upload that channel's own videos through Google's YouTube Data API instead of through a browser.</p>
+<p>One person runs it. Nobody else can use it, and it does not act on any Google Account other than the one that authorised it.</p>
+
+<h2>What it does with Google data</h2>
+<p>It asks for exactly one permission, <code>https://www.googleapis.com/auth/youtube.upload</code>, and it uses it for one purpose: uploading video files to the Cost Stack channel and setting that video's title, description, tags and thumbnail.</p>
+<ul>
+<li>It uploads videos that we produced ourselves. It does not download, watch, index or analyse anyone's videos.</li>
+<li>It does not read viewers' data, comments, subscriber lists or analytics through the API.</li>
+<li>It stores one OAuth refresh token, encrypted, in a private credential vault. It stores no other Google user data.</li>
+<li>It collects nothing from visitors to this page, sets no cookies and runs no analytics.</li>
+<li>It shares nothing with anyone. No advertising, no profiling, no third-party services beyond Google's own API endpoints.</li>
+</ul>
+
+<h2>Contact</h2>
+<p>Questions about this tool or about data it holds: <a href="mailto:sendalaa30@gmail.com">sendalaa30@gmail.com</a>.</p>
+
+<footer>
+<a href="/privacy.html">Privacy policy</a> &nbsp;·&nbsp; <a href="/terms.html">Terms of service</a>
+</footer>
+</main>
+</body>
+</html>
